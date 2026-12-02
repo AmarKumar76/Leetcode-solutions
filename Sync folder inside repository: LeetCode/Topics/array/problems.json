@@ -5,8 +5,28 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-24T10:28:28.216Z",
+  "updatedAt": "2026-12-02T16:40:37.609Z",
   "problems": [
+    {
+      "frontendId": "66",
+      "title": "Plus One",
+      "slug": "plus-one",
+      "problemName": "0066-plus-one",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/plus-one/",
+      "folderPath": "Sync folder inside repository: LeetCode/0066-plus-one/",
+      "readmePath": "Sync folder inside repository: LeetCode/0066-plus-one/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0066-plus-one.java",
+          "path": "Sync folder inside repository: LeetCode/0066-plus-one/0066-plus-one.java",
+          "sha": "a61477e3a7652977dc1ed25ed3f0098817b94a6f",
+          "lastSyncedAt": "2026-12-02T16:40:37.609Z"
+        }
+      ]
+    },
     {
       "frontendId": "73",
       "title": "Set Matrix Zeroes",
