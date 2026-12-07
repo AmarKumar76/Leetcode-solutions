@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-02T16:40:37.609Z",
+  "updatedAt": "2026-12-07T13:28:10.348Z",
   "problems": [
     {
       "frontendId": "66",
@@ -644,6 +644,26 @@
           "path": "Sync folder inside repository: LeetCode/2778-sum-of-squares-of-special-elements/2778-sum-of-squares-of-special-elements.java",
           "sha": "c6687e48e5a1e09324fe05f088b663b221a85247",
           "lastSyncedAt": "2026-10-11T02:26:21.930Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2956",
+      "title": "Find Common Elements Between Two Arrays",
+      "slug": "find-common-elements-between-two-arrays",
+      "problemName": "2956-find-common-elements-between-two-arrays",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-common-elements-between-two-arrays/",
+      "folderPath": "Sync folder inside repository: LeetCode/2956-find-common-elements-between-two-arrays/",
+      "readmePath": "Sync folder inside repository: LeetCode/2956-find-common-elements-between-two-arrays/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2956-find-common-elements-between-two-arrays.java",
+          "path": "Sync folder inside repository: LeetCode/2956-find-common-elements-between-two-arrays/2956-find-common-elements-between-two-arrays.java",
+          "sha": "e9d0aa7c6269d566126813a9b297c36ffefdb818",
+          "lastSyncedAt": "2026-12-07T13:28:10.348Z"
         }
       ]
     },
