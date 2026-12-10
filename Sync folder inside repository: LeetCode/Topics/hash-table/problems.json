@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-10T06:07:48.315Z",
+  "updatedAt": "2026-12-10T06:09:55.883Z",
   "problems": [
     {
       "frontendId": "73",
@@ -143,7 +143,7 @@
           "filename": "2295-replace-elements-in-an-array.java",
           "path": "Sync folder inside repository: LeetCode/2295-replace-elements-in-an-array/2295-replace-elements-in-an-array.java",
           "sha": "1ea021477f9ef715fc2d6ca5cbaeb92f456f24e2",
-          "lastSyncedAt": "2026-12-10T06:07:48.315Z"
+          "lastSyncedAt": "2026-12-10T06:09:55.883Z"
         }
       ]
     },
