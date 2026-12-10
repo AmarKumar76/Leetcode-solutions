@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-07T13:28:10.348Z",
+  "updatedAt": "2026-12-10T06:07:48.315Z",
   "problems": [
     {
       "frontendId": "66",
@@ -624,6 +624,26 @@
           "path": "Sync folder inside repository: LeetCode/2187-minimum-time-to-complete-trips/2187-minimum-time-to-complete-trips.java",
           "sha": "707d26b8d57c6c391d50586729b660d0c487de28",
           "lastSyncedAt": "2026-08-17T07:49:37.411Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2295",
+      "title": "Replace Elements in an Array",
+      "slug": "replace-elements-in-an-array",
+      "problemName": "2295-replace-elements-in-an-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/replace-elements-in-an-array/",
+      "folderPath": "Sync folder inside repository: LeetCode/2295-replace-elements-in-an-array/",
+      "readmePath": "Sync folder inside repository: LeetCode/2295-replace-elements-in-an-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2295-replace-elements-in-an-array.java",
+          "path": "Sync folder inside repository: LeetCode/2295-replace-elements-in-an-array/2295-replace-elements-in-an-array.java",
+          "sha": "1ea021477f9ef715fc2d6ca5cbaeb92f456f24e2",
+          "lastSyncedAt": "2026-12-10T06:07:48.315Z"
         }
       ]
     },
