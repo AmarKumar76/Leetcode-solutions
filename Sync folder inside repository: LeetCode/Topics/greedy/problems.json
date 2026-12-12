@@ -5,7 +5,7 @@
     "name": "Greedy",
     "tagId": "17"
   },
-  "updatedAt": "2026-11-24T10:28:28.216Z",
+  "updatedAt": "2026-12-12T14:58:14.230Z",
   "problems": [
     {
       "frontendId": "410",
@@ -44,6 +44,26 @@
           "path": "Sync folder inside repository: LeetCode/1936-add-minimum-number-of-rungs/1936-add-minimum-number-of-rungs.java",
           "sha": "2cab15db943a87be6c860f6d953e3b30138139ba",
           "lastSyncedAt": "2026-11-24T10:28:28.216Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3732",
+      "title": "Maximum Product of Three Elements After One Replacement",
+      "slug": "maximum-product-of-three-elements-after-one-replacement",
+      "problemName": "3732-maximum-product-of-three-elements-after-one-replacement",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/",
+      "folderPath": "Sync folder inside repository: LeetCode/3732-maximum-product-of-three-elements-after-one-replacement/",
+      "readmePath": "Sync folder inside repository: LeetCode/3732-maximum-product-of-three-elements-after-one-replacement/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3732-maximum-product-of-three-elements-after-one-replacement.java",
+          "path": "Sync folder inside repository: LeetCode/3732-maximum-product-of-three-elements-after-one-replacement/3732-maximum-product-of-three-elements-after-one-replacement.java",
+          "sha": "a746a22cbe1d7f62c298ddd27f0a8bc05a4b200d",
+          "lastSyncedAt": "2026-12-12T14:58:14.230Z"
         }
       ]
     }
