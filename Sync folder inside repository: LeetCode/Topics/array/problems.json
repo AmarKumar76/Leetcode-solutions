@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-12T14:58:14.230Z",
+  "updatedAt": "2026-12-14T16:19:40.186Z",
   "problems": [
     {
       "frontendId": "66",
@@ -864,6 +864,26 @@
           "path": "Sync folder inside repository: LeetCode/3904-smallest-stable-index-ii/3904-smallest-stable-index-ii.java",
           "sha": "f0cc2836e1ccf11abe9401a5c8d921d94b8380b2",
           "lastSyncedAt": "2026-09-05T05:05:09.198Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "4020",
+      "title": "Elevator Requests I",
+      "slug": "elevator-requests-i",
+      "problemName": "4020-elevator-requests-i",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/elevator-requests-i/",
+      "folderPath": "Sync folder inside repository: LeetCode/4020-elevator-requests-i/",
+      "readmePath": "Sync folder inside repository: LeetCode/4020-elevator-requests-i/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "4020-elevator-requests-i.java",
+          "path": "Sync folder inside repository: LeetCode/4020-elevator-requests-i/4020-elevator-requests-i.java",
+          "sha": "07710f2321e611164715f80e1f897696cd169d5a",
+          "lastSyncedAt": "2026-12-14T16:19:40.186Z"
         }
       ]
     },
