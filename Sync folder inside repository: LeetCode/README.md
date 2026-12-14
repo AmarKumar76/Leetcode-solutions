@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 108 | 54 | 50 | 4 |
+| 109 | 55 | 50 | 4 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 8 days | 64 |
+| 1 days | 8 days | 65 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-10-30 | 1 |
 | 2026-10-31 | 1 |
 | 2026-11-01 | 1 |
 | 2026-11-03 | 1 |
@@ -29,6 +28,7 @@ Contains topicwise list of solved problems.
 | 2026-12-09 | 1 |
 | 2026-12-10 | 1 |
 | 2026-12-12 | 1 |
+| 2026-12-14 | 1 |
 
 ## Top Tags
 
@@ -39,8 +39,8 @@ Contains topicwise list of solved problems.
 | Binary Tree | 30 | 28% |
 | Tree | 30 | 28% |
 | Breadth-First Search | 24 | 22% |
+| String | 13 | 12% |
 | Binary Search Tree | 12 | 11% |
-| String | 12 | 11% |
 | Math | 11 | 10% |
 | Database | 10 | 9% |
 | Hash Table | 10 | 9% |
@@ -49,7 +49,7 @@ Contains topicwise list of solved problems.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 44 |
+| [Array](Topics/array/) | 45 |
 | [Backtracking](Topics/backtracking/) | 2 |
 | [Binary Lifting](Topics/binary-lifting/) | 2 |
 | [Binary Search](Topics/binary-search/) | 8 |
@@ -86,11 +86,11 @@ Contains topicwise list of solved problems.
 | [Radix Sort](Topics/radix-sort/) | 1 |
 | [Recursion](Topics/recursion/) | 1 |
 | [Shortest Path](Topics/shortest-path/) | 2 |
-| [Simulation](Topics/simulation/) | 4 |
+| [Simulation](Topics/simulation/) | 5 |
 | [Sliding Window](Topics/sliding-window/) | 2 |
 | [Sorting](Topics/sorting/) | 9 |
 | [Stack](Topics/stack/) | 5 |
-| [String](Topics/string/) | 13 |
+| [String](Topics/string/) | 14 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Ternary Search](Topics/ternary-search/) | 1 |
 | [Topological Sort](Topics/topological-sort/) | 2 |
