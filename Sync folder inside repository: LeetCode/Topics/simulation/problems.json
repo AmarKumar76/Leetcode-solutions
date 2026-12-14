@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-10T06:09:55.883Z",
+  "updatedAt": "2026-12-14T16:19:40.186Z",
   "problems": [
     {
       "frontendId": "67",
@@ -84,6 +84,26 @@
           "path": "Sync folder inside repository: LeetCode/3498-reverse-degree-of-a-string/3498-reverse-degree-of-a-string.java",
           "sha": "6d433ccaec1db9ecb1246aa84051c5881872155a",
           "lastSyncedAt": "2026-09-20T17:19:07.923Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "4020",
+      "title": "Elevator Requests I",
+      "slug": "elevator-requests-i",
+      "problemName": "4020-elevator-requests-i",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/elevator-requests-i/",
+      "folderPath": "Sync folder inside repository: LeetCode/4020-elevator-requests-i/",
+      "readmePath": "Sync folder inside repository: LeetCode/4020-elevator-requests-i/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "4020-elevator-requests-i.java",
+          "path": "Sync folder inside repository: LeetCode/4020-elevator-requests-i/4020-elevator-requests-i.java",
+          "sha": "07710f2321e611164715f80e1f897696cd169d5a",
+          "lastSyncedAt": "2026-12-14T16:19:40.186Z"
         }
       ]
     }
