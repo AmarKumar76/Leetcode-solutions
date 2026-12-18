@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-14T16:19:40.186Z",
+  "updatedAt": "2026-12-18T16:57:33.040Z",
   "problems": [
     {
       "frontendId": "66",
@@ -164,6 +164,26 @@
           "path": "Sync folder inside repository: LeetCode/0283-move-zeroes/0283-move-zeroes.java",
           "sha": "756f7b424e6005ecd3fed7be49ddeebaa9e1a0bc",
           "lastSyncedAt": "2026-09-18T17:27:59.681Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "347",
+      "title": "Top K Frequent Elements",
+      "slug": "top-k-frequent-elements",
+      "problemName": "0347-top-k-frequent-elements",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/top-k-frequent-elements/",
+      "folderPath": "Sync folder inside repository: LeetCode/0347-top-k-frequent-elements/",
+      "readmePath": "Sync folder inside repository: LeetCode/0347-top-k-frequent-elements/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0347-top-k-frequent-elements.java",
+          "path": "Sync folder inside repository: LeetCode/0347-top-k-frequent-elements/0347-top-k-frequent-elements.java",
+          "sha": "a96df434cf2037436cf85018b766e3a2dd6a1c34",
+          "lastSyncedAt": "2026-12-18T16:57:33.040Z"
         }
       ]
     },
