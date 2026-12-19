@@ -5,7 +5,7 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2026-11-06T14:29:32.745Z",
+  "updatedAt": "2026-12-19T02:43:47.732Z",
   "problems": [
     {
       "frontendId": "20",
@@ -64,6 +64,26 @@
           "path": "Sync folder inside repository: LeetCode/0114-flatten-binary-tree-to-linked-list/0114-flatten-binary-tree-to-linked-list.java",
           "sha": "ba2270912e8912d4c90e8eb23e96e735a31c6eeb",
           "lastSyncedAt": "2026-09-28T05:39:10.612Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "155",
+      "title": "Min Stack",
+      "slug": "min-stack",
+      "problemName": "0155-min-stack",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/min-stack/",
+      "folderPath": "Sync folder inside repository: LeetCode/0155-min-stack/",
+      "readmePath": "Sync folder inside repository: LeetCode/0155-min-stack/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0155-min-stack.java",
+          "path": "Sync folder inside repository: LeetCode/0155-min-stack/0155-min-stack.java",
+          "sha": "8b00ce6a1fb66bb091e725b46ed6479d9352d04c",
+          "lastSyncedAt": "2026-12-19T02:43:47.732Z"
         }
       ]
     },
