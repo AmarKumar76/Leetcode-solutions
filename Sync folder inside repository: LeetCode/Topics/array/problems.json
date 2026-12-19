@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-18T16:57:33.040Z",
+  "updatedAt": "2026-12-19T03:38:17.736Z",
   "problems": [
     {
       "frontendId": "66",
@@ -304,6 +304,26 @@
           "path": "Sync folder inside repository: LeetCode/0733-flood-fill/0733-flood-fill.java",
           "sha": "19ebc534f90545a2588e6b096a05b03e1df19151",
           "lastSyncedAt": "2026-10-09T18:52:40.329Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "735",
+      "title": "Asteroid Collision",
+      "slug": "asteroid-collision",
+      "problemName": "0735-asteroid-collision",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/asteroid-collision/",
+      "folderPath": "Sync folder inside repository: LeetCode/0735-asteroid-collision/",
+      "readmePath": "Sync folder inside repository: LeetCode/0735-asteroid-collision/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0735-asteroid-collision.java",
+          "path": "Sync folder inside repository: LeetCode/0735-asteroid-collision/0735-asteroid-collision.java",
+          "sha": "124ea1f3ed99ea39c88d849cce9183d14732e12c",
+          "lastSyncedAt": "2026-12-19T03:38:17.736Z"
         }
       ]
     },
