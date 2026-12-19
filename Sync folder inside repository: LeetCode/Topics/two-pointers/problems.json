@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-11-05T14:02:25.927Z",
+  "updatedAt": "2026-12-19T04:13:13.938Z",
   "problems": [
     {
       "frontendId": "61",
@@ -103,7 +103,7 @@
           "filename": "1961-check-if-string-is-a-prefix-of-array.java",
           "path": "Sync folder inside repository: LeetCode/1961-check-if-string-is-a-prefix-of-array/1961-check-if-string-is-a-prefix-of-array.java",
           "sha": "964ed81b3b9aeea8747f709934b365480f9731cf",
-          "lastSyncedAt": "2026-11-05T14:02:25.927Z"
+          "lastSyncedAt": "2026-12-19T04:13:13.938Z"
         }
       ]
     }
