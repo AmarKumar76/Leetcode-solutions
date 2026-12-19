@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-14T16:19:40.186Z",
+  "updatedAt": "2026-12-19T03:38:17.736Z",
   "problems": [
     {
       "frontendId": "67",
@@ -24,6 +24,26 @@
           "path": "Sync folder inside repository: LeetCode/0067-add-binary/0067-add-binary.java",
           "sha": "c41ca0fc850fd258cbc7d7691c60fa6189bebf75",
           "lastSyncedAt": "2026-09-23T20:12:32.874Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "735",
+      "title": "Asteroid Collision",
+      "slug": "asteroid-collision",
+      "problemName": "0735-asteroid-collision",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/asteroid-collision/",
+      "folderPath": "Sync folder inside repository: LeetCode/0735-asteroid-collision/",
+      "readmePath": "Sync folder inside repository: LeetCode/0735-asteroid-collision/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0735-asteroid-collision.java",
+          "path": "Sync folder inside repository: LeetCode/0735-asteroid-collision/0735-asteroid-collision.java",
+          "sha": "124ea1f3ed99ea39c88d849cce9183d14732e12c",
+          "lastSyncedAt": "2026-12-19T03:38:17.736Z"
         }
       ]
     },
