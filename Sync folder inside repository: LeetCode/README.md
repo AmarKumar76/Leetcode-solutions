@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 112 | 55 | 53 | 4 |
+| 113 | 56 | 53 | 4 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 2 days | 8 days | 67 |
+| 1 days | 8 days | 68 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-03 | 1 |
 | 2026-11-05 | 1 |
 | 2026-11-06 | 1 |
 | 2026-11-27 | 1 |
@@ -29,12 +28,13 @@ Contains topicwise list of solved problems.
 | 2026-12-14 | 1 |
 | 2026-12-18 | 1 |
 | 2026-12-19 | 2 |
+| 2026-12-21 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 42 | 38% |
+| Array | 42 | 37% |
 | Depth-First Search | 37 | 33% |
 | Binary Tree | 30 | 27% |
 | Tree | 30 | 27% |
@@ -55,7 +55,7 @@ Contains topicwise list of solved problems.
 | [Binary Search](Topics/binary-search/) | 8 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 13 |
 | [Binary Tree](Topics/binary-tree/) | 30 |
-| [Bit Manipulation](Topics/bit-manipulation/) | 2 |
+| [Bit Manipulation](Topics/bit-manipulation/) | 3 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 1 |
 | [Breadth-First Search](Topics/breadth-first-search/) | 24 |
 | [Bucket Sort](Topics/bucket-sort/) | 2 |
@@ -66,7 +66,7 @@ Contains topicwise list of solved problems.
 | [Design](Topics/design/) | 1 |
 | [Dijkstra's Algorithm](Topics/dijkstra/) | 2 |
 | [Directed Acyclic Graph](Topics/directed-acyclic-graph/) | 1 |
-| [Divide and Conquer](Topics/divide-and-conquer/) | 6 |
+| [Divide and Conquer](Topics/divide-and-conquer/) | 7 |
 | [DP on Trees](Topics/dp-on-trees/) | 2 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 6 |
 | [Enumeration](Topics/enumeration/) | 2 |
