@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 115 | 56 | 55 | 4 |
+| 116 | 56 | 56 | 4 |
 
 ## Activity
 
@@ -28,7 +28,7 @@ Contains topicwise list of solved problems.
 | 2026-12-14 | 1 |
 | 2026-12-18 | 1 |
 | 2026-12-19 | 2 |
-| 2026-12-21 | 3 |
+| 2026-12-21 | 4 |
 
 ## Top Tags
 
@@ -41,8 +41,8 @@ Contains topicwise list of solved problems.
 | Breadth-First Search | 24 | 21% |
 | String | 13 | 11% |
 | Binary Search Tree | 12 | 10% |
-| Hash Table | 11 | 10% |
-| Math | 11 | 10% |
+| Hash Table | 11 | 9% |
+| Math | 11 | 9% |
 | Database | 10 | 9% |
 
 ## Topics
@@ -55,7 +55,7 @@ Contains topicwise list of solved problems.
 | [Binary Search](Topics/binary-search/) | 8 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 13 |
 | [Binary Tree](Topics/binary-tree/) | 30 |
-| [Bit Manipulation](Topics/bit-manipulation/) | 5 |
+| [Bit Manipulation](Topics/bit-manipulation/) | 6 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 1 |
 | [Breadth-First Search](Topics/breadth-first-search/) | 24 |
 | [Bucket Sort](Topics/bucket-sort/) | 2 |
