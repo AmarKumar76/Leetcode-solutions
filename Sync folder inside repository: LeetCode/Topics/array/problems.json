@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-19T04:13:13.938Z",
+  "updatedAt": "2026-12-21T03:57:19.441Z",
   "problems": [
     {
       "frontendId": "66",
@@ -684,6 +684,26 @@
           "path": "Sync folder inside repository: LeetCode/2295-replace-elements-in-an-array/2295-replace-elements-in-an-array.java",
           "sha": "1ea021477f9ef715fc2d6ca5cbaeb92f456f24e2",
           "lastSyncedAt": "2026-12-10T06:09:55.883Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2433",
+      "title": "Find The Original Array of Prefix Xor",
+      "slug": "find-the-original-array-of-prefix-xor",
+      "problemName": "2433-find-the-original-array-of-prefix-xor",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-original-array-of-prefix-xor/",
+      "folderPath": "Sync folder inside repository: LeetCode/2433-find-the-original-array-of-prefix-xor/",
+      "readmePath": "Sync folder inside repository: LeetCode/2433-find-the-original-array-of-prefix-xor/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2433-find-the-original-array-of-prefix-xor.java",
+          "path": "Sync folder inside repository: LeetCode/2433-find-the-original-array-of-prefix-xor/2433-find-the-original-array-of-prefix-xor.java",
+          "sha": "92cb78c61e905b6b9bcf992558baf113861d095c",
+          "lastSyncedAt": "2026-12-21T03:57:19.441Z"
         }
       ]
     },
