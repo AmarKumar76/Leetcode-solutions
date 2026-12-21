@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-21T03:27:31.597Z",
+  "updatedAt": "2026-12-21T03:57:19.441Z",
   "problems": [
     {
       "frontendId": "67",
@@ -84,6 +84,26 @@
           "path": "Sync folder inside repository: LeetCode/1318-minimum-flips-to-make-a-or-b-equal-to-c/1318-minimum-flips-to-make-a-or-b-equal-to-c.java",
           "sha": "e56c4fd71c8f50cf5a61dc13221c90b857cbf622",
           "lastSyncedAt": "2026-12-21T03:27:31.597Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2433",
+      "title": "Find The Original Array of Prefix Xor",
+      "slug": "find-the-original-array-of-prefix-xor",
+      "problemName": "2433-find-the-original-array-of-prefix-xor",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-original-array-of-prefix-xor/",
+      "folderPath": "Sync folder inside repository: LeetCode/2433-find-the-original-array-of-prefix-xor/",
+      "readmePath": "Sync folder inside repository: LeetCode/2433-find-the-original-array-of-prefix-xor/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2433-find-the-original-array-of-prefix-xor.java",
+          "path": "Sync folder inside repository: LeetCode/2433-find-the-original-array-of-prefix-xor/2433-find-the-original-array-of-prefix-xor.java",
+          "sha": "92cb78c61e905b6b9bcf992558baf113861d095c",
+          "lastSyncedAt": "2026-12-21T03:57:19.441Z"
         }
       ]
     }
