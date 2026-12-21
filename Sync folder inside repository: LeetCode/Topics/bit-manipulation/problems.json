@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-21T03:57:19.441Z",
+  "updatedAt": "2026-12-21T04:25:21.102Z",
   "problems": [
     {
       "frontendId": "67",
@@ -44,6 +44,26 @@
           "path": "Sync folder inside repository: LeetCode/0191-number-of-1-bits/0191-number-of-1-bits.java",
           "sha": "618c159f384c1a5771cf1945395215772c107a7b",
           "lastSyncedAt": "2026-12-21T02:51:13.467Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "201",
+      "title": "Bitwise AND of Numbers Range",
+      "slug": "bitwise-and-of-numbers-range",
+      "problemName": "0201-bitwise-and-of-numbers-range",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/bitwise-and-of-numbers-range/",
+      "folderPath": "Sync folder inside repository: LeetCode/0201-bitwise-and-of-numbers-range/",
+      "readmePath": "Sync folder inside repository: LeetCode/0201-bitwise-and-of-numbers-range/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0201-bitwise-and-of-numbers-range.java",
+          "path": "Sync folder inside repository: LeetCode/0201-bitwise-and-of-numbers-range/0201-bitwise-and-of-numbers-range.java",
+          "sha": "97130405a8f62051793c61983fdcbfecfd572f41",
+          "lastSyncedAt": "2026-12-21T04:25:21.102Z"
         }
       ]
     },
