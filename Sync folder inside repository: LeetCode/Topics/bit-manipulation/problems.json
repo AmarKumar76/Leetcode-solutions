@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-22T02:47:12.127Z",
+  "updatedAt": "2026-12-22T02:57:39.514Z",
   "problems": [
     {
       "frontendId": "67",
@@ -44,6 +44,26 @@
           "path": "Sync folder inside repository: LeetCode/0078-subsets/0078-subsets.java",
           "sha": "f48d38718c2c9abe6cc1ea62c8d4c1c633059b58",
           "lastSyncedAt": "2026-12-22T02:47:12.127Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "90",
+      "title": "Subsets II",
+      "slug": "subsets-ii",
+      "problemName": "0090-subsets-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/subsets-ii/",
+      "folderPath": "Sync folder inside repository: LeetCode/0090-subsets-ii/",
+      "readmePath": "Sync folder inside repository: LeetCode/0090-subsets-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0090-subsets-ii.java",
+          "path": "Sync folder inside repository: LeetCode/0090-subsets-ii/0090-subsets-ii.java",
+          "sha": "66b5e7e2c71580273f4dbc5ef223a3c46d0e187c",
+          "lastSyncedAt": "2026-12-22T02:57:39.514Z"
         }
       ]
     },
