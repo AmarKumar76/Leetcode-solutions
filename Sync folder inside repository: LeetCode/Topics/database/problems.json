@@ -2,9 +2,10 @@
   "version": 1,
   "topic": {
     "slug": "database",
-    "name": "Database"
+    "name": "Database",
+    "tagId": "61043"
   },
-  "updatedAt": "2026-09-29T08:46:31.126Z",
+  "updatedAt": "2026-12-22T13:14:00.923Z",
   "problems": [
     {
       "frontendId": "197",
@@ -182,7 +183,7 @@
           "filename": "1683-invalid-tweets.sql",
           "path": "Sync folder inside repository: LeetCode/1683-invalid-tweets/1683-invalid-tweets.sql",
           "sha": "5c5b7884e3add325145430fdd09b7192e56734d8",
-          "lastSyncedAt": "2026-09-29T07:21:43.696Z"
+          "lastSyncedAt": "2026-12-22T13:14:00.923Z"
         }
       ]
     },
