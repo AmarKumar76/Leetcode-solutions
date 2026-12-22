@@ -2,10 +2,31 @@
   "version": 1,
   "topic": {
     "slug": "hash-function",
-    "name": "Hash Function"
+    "name": "Hash Function",
+    "tagId": "61065"
   },
-  "updatedAt": "2026-09-25T13:06:31.709Z",
+  "updatedAt": "2026-12-22T04:35:14.807Z",
   "problems": [
+    {
+      "frontendId": "187",
+      "title": "Repeated DNA Sequences",
+      "slug": "repeated-dna-sequences",
+      "problemName": "0187-repeated-dna-sequences",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/repeated-dna-sequences/",
+      "folderPath": "Sync folder inside repository: LeetCode/0187-repeated-dna-sequences/",
+      "readmePath": "Sync folder inside repository: LeetCode/0187-repeated-dna-sequences/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0187-repeated-dna-sequences.java",
+          "path": "Sync folder inside repository: LeetCode/0187-repeated-dna-sequences/0187-repeated-dna-sequences.java",
+          "sha": "5d7d99b173e988c659a3f29d04dbf568570b2625",
+          "lastSyncedAt": "2026-12-22T04:35:14.807Z"
+        }
+      ]
+    },
     {
       "frontendId": "572",
       "title": "Subtree of Another Tree",
