@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 117 | 56 | 57 | 4 |
+| 118 | 56 | 58 | 4 |
 
 ## Activity
 
@@ -28,34 +28,34 @@ Contains topicwise list of solved problems.
 | 2026-12-18 | 1 |
 | 2026-12-19 | 2 |
 | 2026-12-21 | 4 |
-| 2026-12-22 | 1 |
+| 2026-12-22 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 44 | 38% |
-| Depth-First Search | 37 | 32% |
-| Binary Tree | 30 | 26% |
-| Tree | 30 | 26% |
-| Breadth-First Search | 24 | 21% |
+| Array | 45 | 38% |
+| Depth-First Search | 37 | 31% |
+| Binary Tree | 30 | 25% |
+| Tree | 30 | 25% |
+| Breadth-First Search | 24 | 20% |
 | String | 13 | 11% |
 | Binary Search Tree | 12 | 10% |
 | Hash Table | 11 | 9% |
 | Math | 11 | 9% |
-| Database | 10 | 9% |
+| Database | 10 | 8% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 49 |
+| [Array](Topics/array/) | 50 |
 | [Backtracking](Topics/backtracking/) | 3 |
 | [Binary Lifting](Topics/binary-lifting/) | 2 |
 | [Binary Search](Topics/binary-search/) | 8 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 13 |
 | [Binary Tree](Topics/binary-tree/) | 30 |
-| [Bit Manipulation](Topics/bit-manipulation/) | 8 |
+| [Bit Manipulation](Topics/bit-manipulation/) | 9 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 1 |
 | [Breadth-First Search](Topics/breadth-first-search/) | 24 |
 | [Bucket Sort](Topics/bucket-sort/) | 2 |
@@ -82,13 +82,14 @@ Contains topicwise list of solved problems.
 | [Matrix](Topics/matrix/) | 10 |
 | [Memoization](Topics/memoization/) | 1 |
 | [Merge Sort](Topics/merge-sort/) | 2 |
-| [Prefix Sum](Topics/prefix-sum/) | 5 |
+| [Prefix Sum](Topics/prefix-sum/) | 6 |
+| [Queue](Topics/queue/) | 1 |
 | [Quickselect](Topics/quickselect/) | 2 |
 | [Radix Sort](Topics/radix-sort/) | 1 |
 | [Recursion](Topics/recursion/) | 1 |
 | [Shortest Path](Topics/shortest-path/) | 2 |
 | [Simulation](Topics/simulation/) | 6 |
-| [Sliding Window](Topics/sliding-window/) | 2 |
+| [Sliding Window](Topics/sliding-window/) | 3 |
 | [Sorting](Topics/sorting/) | 10 |
 | [Stack](Topics/stack/) | 7 |
 | [String](Topics/string/) | 14 |
