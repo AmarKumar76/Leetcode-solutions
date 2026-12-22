@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-22T02:57:39.514Z",
+  "updatedAt": "2026-12-22T03:10:47.674Z",
   "problems": [
     {
       "frontendId": "66",
@@ -764,6 +764,26 @@
           "path": "Sync folder inside repository: LeetCode/2956-find-common-elements-between-two-arrays/2956-find-common-elements-between-two-arrays.java",
           "sha": "e9d0aa7c6269d566126813a9b297c36ffefdb818",
           "lastSyncedAt": "2026-12-07T13:28:10.348Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3191",
+      "title": "Minimum Operations to Make Binary Array Elements Equal to One I",
+      "slug": "minimum-operations-to-make-binary-array-elements-equal-to-one-i",
+      "problemName": "3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-operations-to-make-binary-array-elements-equal-to-one-i/",
+      "folderPath": "Sync folder inside repository: LeetCode/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i/",
+      "readmePath": "Sync folder inside repository: LeetCode/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i.java",
+          "path": "Sync folder inside repository: LeetCode/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i.java",
+          "sha": "3b8681bb6d20d271fa6e573882151d5f00282327",
+          "lastSyncedAt": "2026-12-22T03:10:47.674Z"
         }
       ]
     },
