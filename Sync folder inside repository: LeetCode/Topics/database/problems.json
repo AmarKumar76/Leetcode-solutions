@@ -5,8 +5,28 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-22T13:14:00.923Z",
+  "updatedAt": "2026-12-22T13:23:37.188Z",
   "problems": [
+    {
+      "frontendId": "182",
+      "title": "Duplicate Emails",
+      "slug": "duplicate-emails",
+      "problemName": "0182-duplicate-emails",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/duplicate-emails/",
+      "folderPath": "Sync folder inside repository: LeetCode/0182-duplicate-emails/",
+      "readmePath": "Sync folder inside repository: LeetCode/0182-duplicate-emails/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "0182-duplicate-emails.sql",
+          "path": "Sync folder inside repository: LeetCode/0182-duplicate-emails/0182-duplicate-emails.sql",
+          "sha": "17c1384086ef20f7df4bde75824192147dbecb61",
+          "lastSyncedAt": "2026-12-22T13:23:37.188Z"
+        }
+      ]
+    },
     {
       "frontendId": "197",
       "title": "Rising Temperature",
