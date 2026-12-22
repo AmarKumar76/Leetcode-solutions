@@ -2,9 +2,10 @@
   "version": 1,
   "topic": {
     "slug": "prefix-sum",
-    "name": "Prefix Sum"
+    "name": "Prefix Sum",
+    "tagId": "61068"
   },
-  "updatedAt": "2026-09-05T05:05:09.198Z",
+  "updatedAt": "2026-12-22T03:10:47.674Z",
   "problems": [
     {
       "frontendId": "410",
@@ -63,6 +64,26 @@
           "path": "Sync folder inside repository: LeetCode/1248-count-number-of-nice-subarrays/1248-count-number-of-nice-subarrays.java",
           "sha": "03c8691a5c6ff877e59c8aadda547bc08427ebbb",
           "lastSyncedAt": "2026-09-01T08:42:07.122Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3191",
+      "title": "Minimum Operations to Make Binary Array Elements Equal to One I",
+      "slug": "minimum-operations-to-make-binary-array-elements-equal-to-one-i",
+      "problemName": "3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-operations-to-make-binary-array-elements-equal-to-one-i/",
+      "folderPath": "Sync folder inside repository: LeetCode/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i/",
+      "readmePath": "Sync folder inside repository: LeetCode/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i.java",
+          "path": "Sync folder inside repository: LeetCode/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i.java",
+          "sha": "3b8681bb6d20d271fa6e573882151d5f00282327",
+          "lastSyncedAt": "2026-12-22T03:10:47.674Z"
         }
       ]
     },
