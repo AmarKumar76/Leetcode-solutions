@@ -5,7 +5,7 @@
     "name": "Counting",
     "tagId": "61062"
   },
-  "updatedAt": "2026-12-18T16:57:33.040Z",
+  "updatedAt": "2026-12-22T11:01:49.606Z",
   "problems": [
     {
       "frontendId": "347",
@@ -24,6 +24,26 @@
           "path": "Sync folder inside repository: LeetCode/0347-top-k-frequent-elements/0347-top-k-frequent-elements.java",
           "sha": "a96df434cf2037436cf85018b766e3a2dd6a1c34",
           "lastSyncedAt": "2026-12-18T16:57:33.040Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3545",
+      "title": "Minimum Deletions for At Most K Distinct Characters",
+      "slug": "minimum-deletions-for-at-most-k-distinct-characters",
+      "problemName": "3545-minimum-deletions-for-at-most-k-distinct-characters",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/",
+      "folderPath": "Sync folder inside repository: LeetCode/3545-minimum-deletions-for-at-most-k-distinct-characters/",
+      "readmePath": "Sync folder inside repository: LeetCode/3545-minimum-deletions-for-at-most-k-distinct-characters/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3545-minimum-deletions-for-at-most-k-distinct-characters.java",
+          "path": "Sync folder inside repository: LeetCode/3545-minimum-deletions-for-at-most-k-distinct-characters/3545-minimum-deletions-for-at-most-k-distinct-characters.java",
+          "sha": "e3f89d68d7d2ae84e41d2d0b47bec4ab399ae682",
+          "lastSyncedAt": "2026-12-22T11:01:49.606Z"
         }
       ]
     }
