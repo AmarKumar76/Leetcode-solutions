@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 118 | 56 | 58 | 4 |
+| 119 | 56 | 59 | 4 |
 
 ## Activity
 
@@ -28,7 +28,7 @@ Contains topicwise list of solved problems.
 | 2026-12-18 | 1 |
 | 2026-12-19 | 2 |
 | 2026-12-21 | 4 |
-| 2026-12-22 | 2 |
+| 2026-12-22 | 3 |
 
 ## Top Tags
 
@@ -39,9 +39,9 @@ Contains topicwise list of solved problems.
 | Binary Tree | 30 | 25% |
 | Tree | 30 | 25% |
 | Breadth-First Search | 24 | 20% |
-| String | 13 | 11% |
+| String | 14 | 12% |
 | Binary Search Tree | 12 | 10% |
-| Hash Table | 11 | 9% |
+| Hash Table | 12 | 10% |
 | Math | 11 | 9% |
 | Database | 10 | 8% |
 
@@ -55,7 +55,8 @@ Contains topicwise list of solved problems.
 | [Binary Search](Topics/binary-search/) | 8 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 13 |
 | [Binary Tree](Topics/binary-tree/) | 30 |
-| [Bit Manipulation](Topics/bit-manipulation/) | 9 |
+| [Bit Manipulation](Topics/bit-manipulation/) | 10 |
+| [Boyer–Moore String-Search Algorithm](Topics/boyer-moore-string-search-algorithm/) | 1 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 1 |
 | [Breadth-First Search](Topics/breadth-first-search/) | 24 |
 | [Bucket Sort](Topics/bucket-sort/) | 2 |
@@ -72,8 +73,8 @@ Contains topicwise list of solved problems.
 | [Enumeration](Topics/enumeration/) | 2 |
 | [Graph Theory](Topics/graph/) | 7 |
 | [Greedy](Topics/greedy/) | 3 |
-| [Hash Function](Topics/hash-function/) | 1 |
-| [Hash Table](Topics/hash-table/) | 12 |
+| [Hash Function](Topics/hash-function/) | 2 |
+| [Hash Table](Topics/hash-table/) | 13 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 7 |
 | [Interactive](Topics/interactive/) | 1 |
 | [Linked List](Topics/linked-list/) | 6 |
@@ -87,16 +88,18 @@ Contains topicwise list of solved problems.
 | [Quickselect](Topics/quickselect/) | 2 |
 | [Radix Sort](Topics/radix-sort/) | 1 |
 | [Recursion](Topics/recursion/) | 1 |
+| [Rolling Hash](Topics/rolling-hash/) | 1 |
 | [Shortest Path](Topics/shortest-path/) | 2 |
 | [Simulation](Topics/simulation/) | 6 |
-| [Sliding Window](Topics/sliding-window/) | 3 |
+| [Sliding Window](Topics/sliding-window/) | 4 |
 | [Sorting](Topics/sorting/) | 10 |
 | [Stack](Topics/stack/) | 7 |
-| [String](Topics/string/) | 14 |
+| [String](Topics/string/) | 15 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Ternary Search](Topics/ternary-search/) | 1 |
 | [Topological Sort](Topics/topological-sort/) | 2 |
 | [Tree](Topics/tree/) | 30 |
 | [Two Pointers](Topics/two-pointers/) | 5 |
 | [Union-Find](Topics/union-find/) | 7 |
+| [Z Algorithm](Topics/z-algorithm/) | 1 |
 <!---LeetHub Summary End-->
