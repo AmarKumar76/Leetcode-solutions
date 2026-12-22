@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-18T16:57:33.040Z",
+  "updatedAt": "2026-12-22T04:35:14.807Z",
   "problems": [
     {
       "frontendId": "73",
@@ -24,6 +24,26 @@
           "path": "Sync folder inside repository: LeetCode/0073-set-matrix-zeroes/0073-set-matrix-zeroes.java",
           "sha": "5dea1e5452f7e08c10230ac94a0b4ed10ff62d6a",
           "lastSyncedAt": "2026-10-30T18:10:33.125Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "187",
+      "title": "Repeated DNA Sequences",
+      "slug": "repeated-dna-sequences",
+      "problemName": "0187-repeated-dna-sequences",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/repeated-dna-sequences/",
+      "folderPath": "Sync folder inside repository: LeetCode/0187-repeated-dna-sequences/",
+      "readmePath": "Sync folder inside repository: LeetCode/0187-repeated-dna-sequences/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0187-repeated-dna-sequences.java",
+          "path": "Sync folder inside repository: LeetCode/0187-repeated-dna-sequences/0187-repeated-dna-sequences.java",
+          "sha": "5d7d99b173e988c659a3f29d04dbf568570b2625",
+          "lastSyncedAt": "2026-12-22T04:35:14.807Z"
         }
       ]
     },
