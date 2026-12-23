@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 124 | 61 | 59 | 4 |
+| 125 | 62 | 59 | 4 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 3 days | 8 days | 70 |
+| 4 days | 8 days | 71 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-27 | 1 |
 | 2026-11-29 | 1 |
 | 2026-12-01 | 1 |
 | 2026-12-02 | 1 |
@@ -29,16 +28,17 @@ Contains topicwise list of solved problems.
 | 2026-12-21 | 4 |
 | 2026-12-22 | 5 |
 | 2026-12-23 | 3 |
+| 2026-12-24 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
 | Array | 45 | 36% |
-| Depth-First Search | 37 | 30% |
-| Binary Tree | 30 | 24% |
-| Tree | 30 | 24% |
-| Breadth-First Search | 24 | 19% |
+| Depth-First Search | 38 | 30% |
+| Binary Tree | 31 | 25% |
+| Tree | 31 | 25% |
+| Breadth-First Search | 25 | 20% |
 | String | 15 | 12% |
 | Database | 14 | 11% |
 | Hash Table | 13 | 10% |
@@ -54,16 +54,16 @@ Contains topicwise list of solved problems.
 | [Binary Lifting](Topics/binary-lifting/) | 2 |
 | [Binary Search](Topics/binary-search/) | 8 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 13 |
-| [Binary Tree](Topics/binary-tree/) | 30 |
+| [Binary Tree](Topics/binary-tree/) | 31 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 10 |
 | [Boyer–Moore String-Search Algorithm](Topics/boyer-moore-string-search-algorithm/) | 1 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 1 |
-| [Breadth-First Search](Topics/breadth-first-search/) | 24 |
+| [Breadth-First Search](Topics/breadth-first-search/) | 25 |
 | [Bucket Sort](Topics/bucket-sort/) | 2 |
 | [Counting](Topics/counting/) | 2 |
 | [Counting Sort](Topics/counting-sort/) | 1 |
 | [Database](Topics/database/) | 14 |
-| [Depth-First Search](Topics/depth-first-search/) | 38 |
+| [Depth-First Search](Topics/depth-first-search/) | 39 |
 | [Design](Topics/design/) | 1 |
 | [Dijkstra's Algorithm](Topics/dijkstra/) | 2 |
 | [Directed Acyclic Graph](Topics/directed-acyclic-graph/) | 1 |
@@ -98,7 +98,7 @@ Contains topicwise list of solved problems.
 | [String Matching](Topics/string-matching/) | 1 |
 | [Ternary Search](Topics/ternary-search/) | 1 |
 | [Topological Sort](Topics/topological-sort/) | 2 |
-| [Tree](Topics/tree/) | 30 |
+| [Tree](Topics/tree/) | 31 |
 | [Two Pointers](Topics/two-pointers/) | 5 |
 | [Union-Find](Topics/union-find/) | 7 |
 | [Z Algorithm](Topics/z-algorithm/) | 1 |
