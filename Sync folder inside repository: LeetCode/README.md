@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 122 | 59 | 59 | 4 |
+| 123 | 60 | 59 | 4 |
 
 ## Activity
 
@@ -28,7 +28,7 @@ Contains topicwise list of solved problems.
 | 2026-12-19 | 2 |
 | 2026-12-21 | 4 |
 | 2026-12-22 | 5 |
-| 2026-12-23 | 1 |
+| 2026-12-23 | 2 |
 
 ## Top Tags
 
@@ -36,13 +36,13 @@ Contains topicwise list of solved problems.
 | --- | ---: | ---: |
 | Array | 45 | 37% |
 | Depth-First Search | 37 | 30% |
-| Binary Tree | 30 | 25% |
-| Tree | 30 | 25% |
+| Binary Tree | 30 | 24% |
+| Tree | 30 | 24% |
 | Breadth-First Search | 24 | 20% |
 | String | 15 | 12% |
+| Database | 13 | 11% |
 | Hash Table | 13 | 11% |
 | Binary Search Tree | 12 | 10% |
-| Database | 12 | 10% |
 | Math | 11 | 9% |
 
 ## Topics
@@ -62,7 +62,7 @@ Contains topicwise list of solved problems.
 | [Bucket Sort](Topics/bucket-sort/) | 2 |
 | [Counting](Topics/counting/) | 2 |
 | [Counting Sort](Topics/counting-sort/) | 1 |
-| [Database](Topics/database/) | 12 |
+| [Database](Topics/database/) | 13 |
 | [Depth-First Search](Topics/depth-first-search/) | 38 |
 | [Design](Topics/design/) | 1 |
 | [Dijkstra's Algorithm](Topics/dijkstra/) | 2 |
