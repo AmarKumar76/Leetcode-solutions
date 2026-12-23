@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-23T05:56:04.312Z",
+  "updatedAt": "2026-12-23T07:33:26.974Z",
   "problems": [
     {
       "frontendId": "175",
@@ -64,6 +64,26 @@
           "path": "Sync folder inside repository: LeetCode/0182-duplicate-emails/0182-duplicate-emails.sql",
           "sha": "17c1384086ef20f7df4bde75824192147dbecb61",
           "lastSyncedAt": "2026-12-22T13:23:37.188Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "183",
+      "title": "Customers Who Never Order",
+      "slug": "customers-who-never-order",
+      "problemName": "0183-customers-who-never-order",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/customers-who-never-order/",
+      "folderPath": "Sync folder inside repository: LeetCode/0183-customers-who-never-order/",
+      "readmePath": "Sync folder inside repository: LeetCode/0183-customers-who-never-order/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "0183-customers-who-never-order.sql",
+          "path": "Sync folder inside repository: LeetCode/0183-customers-who-never-order/0183-customers-who-never-order.sql",
+          "sha": "10375336bfec309a9e6710100bd980ed2787ad4e",
+          "lastSyncedAt": "2026-12-23T07:33:26.974Z"
         }
       ]
     },
