@@ -5,8 +5,28 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-22T13:23:37.188Z",
+  "updatedAt": "2026-12-23T05:45:19.117Z",
   "problems": [
+    {
+      "frontendId": "175",
+      "title": "Combine Two Tables",
+      "slug": "combine-two-tables",
+      "problemName": "0175-combine-two-tables",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/combine-two-tables/",
+      "folderPath": "Sync folder inside repository: LeetCode/0175-combine-two-tables/",
+      "readmePath": "Sync folder inside repository: LeetCode/0175-combine-two-tables/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "0175-combine-two-tables.sql",
+          "path": "Sync folder inside repository: LeetCode/0175-combine-two-tables/0175-combine-two-tables.sql",
+          "sha": "ebe84d6e4c0020b0944dfb2f9eead5d61cfa37f7",
+          "lastSyncedAt": "2026-12-23T05:45:19.117Z"
+        }
+      ]
+    },
     {
       "frontendId": "182",
       "title": "Duplicate Emails",
