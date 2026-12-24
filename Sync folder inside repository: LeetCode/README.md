@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 128 | 65 | 59 | 4 |
+| 129 | 66 | 59 | 4 |
 
 ## Activity
 
@@ -28,22 +28,22 @@ Contains topicwise list of solved problems.
 | 2026-12-21 | 4 |
 | 2026-12-22 | 5 |
 | 2026-12-23 | 3 |
-| 2026-12-24 | 4 |
+| 2026-12-24 | 5 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
 | Array | 46 | 36% |
-| Depth-First Search | 38 | 30% |
+| Depth-First Search | 38 | 29% |
 | Binary Tree | 31 | 24% |
 | Tree | 31 | 24% |
-| Breadth-First Search | 25 | 20% |
-| String | 15 | 12% |
+| Breadth-First Search | 25 | 19% |
+| String | 16 | 12% |
+| Hash Table | 15 | 12% |
 | Database | 14 | 11% |
-| Hash Table | 14 | 11% |
-| Binary Search Tree | 12 | 9% |
-| Bit Manipulation | 12 | 9% |
+| Bit Manipulation | 13 | 10% |
+| Sorting | 13 | 10% |
 
 ## Topics
 
@@ -55,7 +55,7 @@ Contains topicwise list of solved problems.
 | [Binary Search](Topics/binary-search/) | 9 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 13 |
 | [Binary Tree](Topics/binary-tree/) | 31 |
-| [Bit Manipulation](Topics/bit-manipulation/) | 13 |
+| [Bit Manipulation](Topics/bit-manipulation/) | 14 |
 | [Boyer–Moore String-Search Algorithm](Topics/boyer-moore-string-search-algorithm/) | 1 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 1 |
 | [Breadth-First Search](Topics/breadth-first-search/) | 25 |
@@ -74,7 +74,7 @@ Contains topicwise list of solved problems.
 | [Graph Theory](Topics/graph/) | 7 |
 | [Greedy](Topics/greedy/) | 4 |
 | [Hash Function](Topics/hash-function/) | 2 |
-| [Hash Table](Topics/hash-table/) | 15 |
+| [Hash Table](Topics/hash-table/) | 16 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 7 |
 | [Interactive](Topics/interactive/) | 1 |
 | [Linked List](Topics/linked-list/) | 6 |
@@ -92,9 +92,9 @@ Contains topicwise list of solved problems.
 | [Shortest Path](Topics/shortest-path/) | 2 |
 | [Simulation](Topics/simulation/) | 6 |
 | [Sliding Window](Topics/sliding-window/) | 4 |
-| [Sorting](Topics/sorting/) | 12 |
+| [Sorting](Topics/sorting/) | 13 |
 | [Stack](Topics/stack/) | 7 |
-| [String](Topics/string/) | 16 |
+| [String](Topics/string/) | 17 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Ternary Search](Topics/ternary-search/) | 1 |
 | [Topological Sort](Topics/topological-sort/) | 2 |
