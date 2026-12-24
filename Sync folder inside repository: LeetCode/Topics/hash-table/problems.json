@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-24T02:43:31.979Z",
+  "updatedAt": "2026-12-24T03:51:12.378Z",
   "problems": [
     {
       "frontendId": "73",
@@ -84,6 +84,26 @@
           "path": "Sync folder inside repository: LeetCode/0347-top-k-frequent-elements/0347-top-k-frequent-elements.java",
           "sha": "a96df434cf2037436cf85018b766e3a2dd6a1c34",
           "lastSyncedAt": "2026-12-18T16:57:33.040Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "389",
+      "title": "Find the Difference",
+      "slug": "find-the-difference",
+      "problemName": "0389-find-the-difference",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-difference/",
+      "folderPath": "Sync folder inside repository: LeetCode/0389-find-the-difference/",
+      "readmePath": "Sync folder inside repository: LeetCode/0389-find-the-difference/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0389-find-the-difference.java",
+          "path": "Sync folder inside repository: LeetCode/0389-find-the-difference/0389-find-the-difference.java",
+          "sha": "670c1a5fc325b0b318ea2e63c9ed1a70c1678d36",
+          "lastSyncedAt": "2026-12-24T03:51:12.378Z"
         }
       ]
     },
