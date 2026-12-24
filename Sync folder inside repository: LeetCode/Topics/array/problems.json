@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-22T03:10:47.674Z",
+  "updatedAt": "2026-12-24T02:43:31.979Z",
   "problems": [
     {
       "frontendId": "66",
@@ -164,6 +164,26 @@
           "path": "Sync folder inside repository: LeetCode/0215-kth-largest-element-in-an-array/0215-kth-largest-element-in-an-array.java",
           "sha": "812ec1002f7341b3b2fc803c1a77da301d803e42",
           "lastSyncedAt": "2026-10-11T12:35:26.555Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "268",
+      "title": "Missing Number",
+      "slug": "missing-number",
+      "problemName": "0268-missing-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/missing-number/",
+      "folderPath": "Sync folder inside repository: LeetCode/0268-missing-number/",
+      "readmePath": "Sync folder inside repository: LeetCode/0268-missing-number/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0268-missing-number.java",
+          "path": "Sync folder inside repository: LeetCode/0268-missing-number/0268-missing-number.java",
+          "sha": "322391204d3aa7282ebae593863957d47ed839e3",
+          "lastSyncedAt": "2026-12-24T02:43:31.979Z"
         }
       ]
     },
