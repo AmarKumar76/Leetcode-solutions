@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-22T11:01:49.606Z",
+  "updatedAt": "2026-12-24T02:43:31.979Z",
   "problems": [
     {
       "frontendId": "73",
@@ -44,6 +44,26 @@
           "path": "Sync folder inside repository: LeetCode/0187-repeated-dna-sequences/0187-repeated-dna-sequences.java",
           "sha": "5d7d99b173e988c659a3f29d04dbf568570b2625",
           "lastSyncedAt": "2026-12-22T04:35:14.807Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "268",
+      "title": "Missing Number",
+      "slug": "missing-number",
+      "problemName": "0268-missing-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/missing-number/",
+      "folderPath": "Sync folder inside repository: LeetCode/0268-missing-number/",
+      "readmePath": "Sync folder inside repository: LeetCode/0268-missing-number/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0268-missing-number.java",
+          "path": "Sync folder inside repository: LeetCode/0268-missing-number/0268-missing-number.java",
+          "sha": "322391204d3aa7282ebae593863957d47ed839e3",
+          "lastSyncedAt": "2026-12-24T02:43:31.979Z"
         }
       ]
     },
