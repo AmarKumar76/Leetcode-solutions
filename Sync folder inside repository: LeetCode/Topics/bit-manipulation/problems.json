@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-24T02:43:31.979Z",
+  "updatedAt": "2026-12-24T03:08:07.604Z",
   "problems": [
     {
       "frontendId": "67",
@@ -84,6 +84,26 @@
           "path": "Sync folder inside repository: LeetCode/0187-repeated-dna-sequences/0187-repeated-dna-sequences.java",
           "sha": "5d7d99b173e988c659a3f29d04dbf568570b2625",
           "lastSyncedAt": "2026-12-22T04:35:14.807Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "190",
+      "title": "Reverse Bits",
+      "slug": "reverse-bits",
+      "problemName": "0190-reverse-bits",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/reverse-bits/",
+      "folderPath": "Sync folder inside repository: LeetCode/0190-reverse-bits/",
+      "readmePath": "Sync folder inside repository: LeetCode/0190-reverse-bits/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0190-reverse-bits.java",
+          "path": "Sync folder inside repository: LeetCode/0190-reverse-bits/0190-reverse-bits.java",
+          "sha": "2d5cccd1bb89d3e18a10198f0e6af91f69d28f05",
+          "lastSyncedAt": "2026-12-24T03:08:07.604Z"
         }
       ]
     },
