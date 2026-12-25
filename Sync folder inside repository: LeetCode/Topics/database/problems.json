@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-23T07:33:26.974Z",
+  "updatedAt": "2026-12-25T09:35:09.380Z",
   "problems": [
     {
       "frontendId": "175",
@@ -104,6 +104,26 @@
           "path": "Sync folder inside repository: LeetCode/0197-rising-temperature/0197-rising-temperature.sql",
           "sha": "563084b015eed4e301965318b4d278ed97e8abbc",
           "lastSyncedAt": "2026-09-29T08:07:52.329Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "570",
+      "title": "Managers with at Least 5 Direct Reports",
+      "slug": "managers-with-at-least-5-direct-reports",
+      "problemName": "0570-managers-with-at-least-5-direct-reports",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/managers-with-at-least-5-direct-reports/",
+      "folderPath": "Sync folder inside repository: LeetCode/0570-managers-with-at-least-5-direct-reports/",
+      "readmePath": "Sync folder inside repository: LeetCode/0570-managers-with-at-least-5-direct-reports/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "0570-managers-with-at-least-5-direct-reports.sql",
+          "path": "Sync folder inside repository: LeetCode/0570-managers-with-at-least-5-direct-reports/0570-managers-with-at-least-5-direct-reports.sql",
+          "sha": "6833fe519848a45799d12cca650cb2de7df28c0e",
+          "lastSyncedAt": "2026-12-25T09:35:09.380Z"
         }
       ]
     },
