@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 129 | 66 | 59 | 4 |
+| 130 | 66 | 60 | 4 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 4 days | 8 days | 71 |
+| 5 days | 8 days | 72 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-29 | 1 |
 | 2026-12-01 | 1 |
 | 2026-12-02 | 1 |
 | 2026-12-07 | 1 |
@@ -29,19 +28,20 @@ Contains topicwise list of solved problems.
 | 2026-12-22 | 5 |
 | 2026-12-23 | 3 |
 | 2026-12-24 | 5 |
+| 2026-12-25 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 46 | 36% |
+| Array | 46 | 35% |
 | Depth-First Search | 38 | 29% |
 | Binary Tree | 31 | 24% |
 | Tree | 31 | 24% |
 | Breadth-First Search | 25 | 19% |
 | String | 16 | 12% |
+| Database | 15 | 12% |
 | Hash Table | 15 | 12% |
-| Database | 14 | 11% |
 | Bit Manipulation | 13 | 10% |
 | Sorting | 13 | 10% |
 
@@ -62,7 +62,7 @@ Contains topicwise list of solved problems.
 | [Bucket Sort](Topics/bucket-sort/) | 2 |
 | [Counting](Topics/counting/) | 2 |
 | [Counting Sort](Topics/counting-sort/) | 1 |
-| [Database](Topics/database/) | 14 |
+| [Database](Topics/database/) | 15 |
 | [Depth-First Search](Topics/depth-first-search/) | 39 |
 | [Design](Topics/design/) | 1 |
 | [Dijkstra's Algorithm](Topics/dijkstra/) | 2 |
