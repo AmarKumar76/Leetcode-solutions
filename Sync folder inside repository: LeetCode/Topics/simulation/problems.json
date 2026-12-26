@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-19T03:38:17.736Z",
+  "updatedAt": "2026-12-26T19:42:10.361Z",
   "problems": [
     {
       "frontendId": "67",
@@ -104,6 +104,26 @@
           "path": "Sync folder inside repository: LeetCode/3498-reverse-degree-of-a-string/3498-reverse-degree-of-a-string.java",
           "sha": "6d433ccaec1db9ecb1246aa84051c5881872155a",
           "lastSyncedAt": "2026-09-20T17:19:07.923Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3842",
+      "title": "Toggle Light Bulbs",
+      "slug": "toggle-light-bulbs",
+      "problemName": "3842-toggle-light-bulbs",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/toggle-light-bulbs/",
+      "folderPath": "Sync folder inside repository: LeetCode/3842-toggle-light-bulbs/",
+      "readmePath": "Sync folder inside repository: LeetCode/3842-toggle-light-bulbs/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3842-toggle-light-bulbs.java",
+          "path": "Sync folder inside repository: LeetCode/3842-toggle-light-bulbs/3842-toggle-light-bulbs.java",
+          "sha": "a59ad04c76bd1a8d7ebb162ffbf8322b3f9ba439",
+          "lastSyncedAt": "2026-12-26T19:42:10.361Z"
         }
       ]
     },
