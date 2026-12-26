@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-24T02:43:31.979Z",
+  "updatedAt": "2026-12-26T19:42:10.361Z",
   "problems": [
     {
       "frontendId": "66",
@@ -904,6 +904,26 @@
           "path": "Sync folder inside repository: LeetCode/3736-minimum-moves-to-equal-array-elements-iii/3736-minimum-moves-to-equal-array-elements-iii.java",
           "sha": "041db7a6a7bae3ade6b554914dea81073f3d37d4",
           "lastSyncedAt": "2026-11-03T10:55:50.207Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3842",
+      "title": "Toggle Light Bulbs",
+      "slug": "toggle-light-bulbs",
+      "problemName": "3842-toggle-light-bulbs",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/toggle-light-bulbs/",
+      "folderPath": "Sync folder inside repository: LeetCode/3842-toggle-light-bulbs/",
+      "readmePath": "Sync folder inside repository: LeetCode/3842-toggle-light-bulbs/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3842-toggle-light-bulbs.java",
+          "path": "Sync folder inside repository: LeetCode/3842-toggle-light-bulbs/3842-toggle-light-bulbs.java",
+          "sha": "a59ad04c76bd1a8d7ebb162ffbf8322b3f9ba439",
+          "lastSyncedAt": "2026-12-26T19:42:10.361Z"
         }
       ]
     },
