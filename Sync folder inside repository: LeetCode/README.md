@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 130 | 66 | 60 | 4 |
+| 131 | 67 | 60 | 4 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 5 days | 8 days | 72 |
+| 1 days | 8 days | 73 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-01 | 1 |
 | 2026-12-02 | 1 |
 | 2026-12-07 | 1 |
 | 2026-12-09 | 1 |
@@ -29,27 +28,28 @@ Contains topicwise list of solved problems.
 | 2026-12-23 | 3 |
 | 2026-12-24 | 5 |
 | 2026-12-25 | 1 |
+| 2026-12-27 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 46 | 35% |
+| Array | 47 | 36% |
 | Depth-First Search | 38 | 29% |
 | Binary Tree | 31 | 24% |
 | Tree | 31 | 24% |
 | Breadth-First Search | 25 | 19% |
+| Hash Table | 16 | 12% |
 | String | 16 | 12% |
-| Database | 15 | 12% |
-| Hash Table | 15 | 12% |
+| Database | 15 | 11% |
+| Sorting | 14 | 11% |
 | Bit Manipulation | 13 | 10% |
-| Sorting | 13 | 10% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 51 |
+| [Array](Topics/array/) | 52 |
 | [Backtracking](Topics/backtracking/) | 3 |
 | [Binary Lifting](Topics/binary-lifting/) | 2 |
 | [Binary Search](Topics/binary-search/) | 9 |
@@ -74,7 +74,7 @@ Contains topicwise list of solved problems.
 | [Graph Theory](Topics/graph/) | 7 |
 | [Greedy](Topics/greedy/) | 4 |
 | [Hash Function](Topics/hash-function/) | 2 |
-| [Hash Table](Topics/hash-table/) | 16 |
+| [Hash Table](Topics/hash-table/) | 17 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 7 |
 | [Interactive](Topics/interactive/) | 1 |
 | [Linked List](Topics/linked-list/) | 6 |
@@ -90,9 +90,9 @@ Contains topicwise list of solved problems.
 | [Recursion](Topics/recursion/) | 1 |
 | [Rolling Hash](Topics/rolling-hash/) | 1 |
 | [Shortest Path](Topics/shortest-path/) | 2 |
-| [Simulation](Topics/simulation/) | 6 |
+| [Simulation](Topics/simulation/) | 7 |
 | [Sliding Window](Topics/sliding-window/) | 4 |
-| [Sorting](Topics/sorting/) | 13 |
+| [Sorting](Topics/sorting/) | 14 |
 | [Stack](Topics/stack/) | 7 |
 | [String](Topics/string/) | 17 |
 | [String Matching](Topics/string-matching/) | 1 |
