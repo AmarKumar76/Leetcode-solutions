@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-24T03:51:12.378Z",
+  "updatedAt": "2026-12-26T19:42:10.361Z",
   "problems": [
     {
       "frontendId": "148",
@@ -264,6 +264,26 @@
           "path": "Sync folder inside repository: LeetCode/3732-maximum-product-of-three-elements-after-one-replacement/3732-maximum-product-of-three-elements-after-one-replacement.java",
           "sha": "a746a22cbe1d7f62c298ddd27f0a8bc05a4b200d",
           "lastSyncedAt": "2026-12-12T14:58:14.230Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3842",
+      "title": "Toggle Light Bulbs",
+      "slug": "toggle-light-bulbs",
+      "problemName": "3842-toggle-light-bulbs",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/toggle-light-bulbs/",
+      "folderPath": "Sync folder inside repository: LeetCode/3842-toggle-light-bulbs/",
+      "readmePath": "Sync folder inside repository: LeetCode/3842-toggle-light-bulbs/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3842-toggle-light-bulbs.java",
+          "path": "Sync folder inside repository: LeetCode/3842-toggle-light-bulbs/3842-toggle-light-bulbs.java",
+          "sha": "a59ad04c76bd1a8d7ebb162ffbf8322b3f9ba439",
+          "lastSyncedAt": "2026-12-26T19:42:10.361Z"
         }
       ]
     }
