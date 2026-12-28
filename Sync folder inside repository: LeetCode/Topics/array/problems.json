@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-26T19:42:10.361Z",
+  "updatedAt": "2026-12-28T02:30:35.920Z",
   "problems": [
     {
       "frontendId": "66",
@@ -864,6 +864,26 @@
           "path": "Sync folder inside repository: LeetCode/3619-count-islands-with-total-value-divisible-by-k/3619-count-islands-with-total-value-divisible-by-k.java",
           "sha": "d146070bb67a0857da4aeb2a77e3648d2890d00d",
           "lastSyncedAt": "2026-10-26T14:32:00.072Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3702",
+      "title": "Longest Subsequence With Non-Zero Bitwise XOR",
+      "slug": "longest-subsequence-with-non-zero-bitwise-xor",
+      "problemName": "3702-longest-subsequence-with-non-zero-bitwise-xor",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-subsequence-with-non-zero-bitwise-xor/",
+      "folderPath": "Sync folder inside repository: LeetCode/3702-longest-subsequence-with-non-zero-bitwise-xor/",
+      "readmePath": "Sync folder inside repository: LeetCode/3702-longest-subsequence-with-non-zero-bitwise-xor/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3702-longest-subsequence-with-non-zero-bitwise-xor.java",
+          "path": "Sync folder inside repository: LeetCode/3702-longest-subsequence-with-non-zero-bitwise-xor/3702-longest-subsequence-with-non-zero-bitwise-xor.java",
+          "sha": "9f1b51acf11db4d47ae959c79d72fde9064fd1c2",
+          "lastSyncedAt": "2026-12-28T02:30:35.920Z"
         }
       ]
     },
