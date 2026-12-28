@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-28T02:30:35.920Z",
+  "updatedAt": "2026-12-28T02:49:13.914Z",
   "problems": [
     {
       "frontendId": "67",
@@ -244,6 +244,26 @@
           "path": "Sync folder inside repository: LeetCode/1318-minimum-flips-to-make-a-or-b-equal-to-c/1318-minimum-flips-to-make-a-or-b-equal-to-c.java",
           "sha": "e56c4fd71c8f50cf5a61dc13221c90b857cbf622",
           "lastSyncedAt": "2026-12-21T03:27:31.597Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1680",
+      "title": "Concatenation of Consecutive Binary Numbers",
+      "slug": "concatenation-of-consecutive-binary-numbers",
+      "problemName": "1680-concatenation-of-consecutive-binary-numbers",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/concatenation-of-consecutive-binary-numbers/",
+      "folderPath": "Sync folder inside repository: LeetCode/1680-concatenation-of-consecutive-binary-numbers/",
+      "readmePath": "Sync folder inside repository: LeetCode/1680-concatenation-of-consecutive-binary-numbers/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1680-concatenation-of-consecutive-binary-numbers.java",
+          "path": "Sync folder inside repository: LeetCode/1680-concatenation-of-consecutive-binary-numbers/1680-concatenation-of-consecutive-binary-numbers.java",
+          "sha": "414d9506fb49cd79d5568056b184a8ca0358fce4",
+          "lastSyncedAt": "2026-12-28T02:49:13.914Z"
         }
       ]
     },
