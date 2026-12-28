@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 135 | 67 | 64 | 4 |
+| 136 | 67 | 65 | 4 |
 
 ## Activity
 
@@ -28,18 +28,18 @@ Contains topicwise list of solved problems.
 | 2026-12-24 | 5 |
 | 2026-12-25 | 1 |
 | 2026-12-27 | 1 |
-| 2026-12-28 | 4 |
+| 2026-12-28 | 5 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 49 | 36% |
+| Array | 50 | 37% |
 | Depth-First Search | 38 | 28% |
 | Binary Tree | 31 | 23% |
 | Tree | 31 | 23% |
-| Breadth-First Search | 25 | 19% |
-| Bit Manipulation | 17 | 13% |
+| Breadth-First Search | 25 | 18% |
+| Bit Manipulation | 18 | 13% |
 | Hash Table | 17 | 13% |
 | String | 17 | 13% |
 | Database | 15 | 11% |
@@ -49,13 +49,13 @@ Contains topicwise list of solved problems.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 54 |
+| [Array](Topics/array/) | 55 |
 | [Backtracking](Topics/backtracking/) | 3 |
 | [Binary Lifting](Topics/binary-lifting/) | 2 |
 | [Binary Search](Topics/binary-search/) | 9 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 13 |
 | [Binary Tree](Topics/binary-tree/) | 31 |
-| [Bit Manipulation](Topics/bit-manipulation/) | 18 |
+| [Bit Manipulation](Topics/bit-manipulation/) | 19 |
 | [Boyer–Moore String-Search Algorithm](Topics/boyer-moore-string-search-algorithm/) | 1 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 1 |
 | [Breadth-First Search](Topics/breadth-first-search/) | 25 |
