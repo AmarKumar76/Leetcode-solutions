@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-28T03:46:57.019Z",
+  "updatedAt": "2026-12-28T04:34:38.718Z",
   "problems": [
     {
       "frontendId": "67",
@@ -324,6 +324,26 @@
           "path": "Sync folder inside repository: LeetCode/2433-find-the-original-array-of-prefix-xor/2433-find-the-original-array-of-prefix-xor.java",
           "sha": "92cb78c61e905b6b9bcf992558baf113861d095c",
           "lastSyncedAt": "2026-12-21T03:57:19.441Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2997",
+      "title": "Minimum Number of Operations to Make Array XOR Equal to K",
+      "slug": "minimum-number-of-operations-to-make-array-xor-equal-to-k",
+      "problemName": "2997-minimum-number-of-operations-to-make-array-xor-equal-to-k",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-number-of-operations-to-make-array-xor-equal-to-k/",
+      "folderPath": "Sync folder inside repository: LeetCode/2997-minimum-number-of-operations-to-make-array-xor-equal-to-k/",
+      "readmePath": "Sync folder inside repository: LeetCode/2997-minimum-number-of-operations-to-make-array-xor-equal-to-k/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2997-minimum-number-of-operations-to-make-array-xor-equal-to-k.java",
+          "path": "Sync folder inside repository: LeetCode/2997-minimum-number-of-operations-to-make-array-xor-equal-to-k/2997-minimum-number-of-operations-to-make-array-xor-equal-to-k.java",
+          "sha": "9c06044b266febaf31401a2f3ee6c22b429f4fe9",
+          "lastSyncedAt": "2026-12-28T04:34:38.718Z"
         }
       ]
     },
