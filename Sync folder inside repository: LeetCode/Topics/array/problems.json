@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-28T02:30:35.920Z",
+  "updatedAt": "2026-12-28T03:09:37.872Z",
   "problems": [
     {
       "frontendId": "66",
@@ -504,6 +504,26 @@
           "path": "Sync folder inside repository: LeetCode/1299-replace-elements-with-greatest-element-on-right-side/1299-replace-elements-with-greatest-element-on-right-side.java",
           "sha": "e4f8e595d12201fe1ef076574fea618a5fec01aa",
           "lastSyncedAt": "2026-09-19T06:43:49.739Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1310",
+      "title": "XOR Queries of a Subarray",
+      "slug": "xor-queries-of-a-subarray",
+      "problemName": "1310-xor-queries-of-a-subarray",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/xor-queries-of-a-subarray/",
+      "folderPath": "Sync folder inside repository: LeetCode/1310-xor-queries-of-a-subarray/",
+      "readmePath": "Sync folder inside repository: LeetCode/1310-xor-queries-of-a-subarray/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1310-xor-queries-of-a-subarray.java",
+          "path": "Sync folder inside repository: LeetCode/1310-xor-queries-of-a-subarray/1310-xor-queries-of-a-subarray.java",
+          "sha": "99a310c49d06867420b8935766036734095e7eae",
+          "lastSyncedAt": "2026-12-28T03:09:37.872Z"
         }
       ]
     },
