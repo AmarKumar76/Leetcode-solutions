@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-22T03:10:47.674Z",
+  "updatedAt": "2026-12-28T03:09:37.872Z",
   "problems": [
     {
       "frontendId": "410",
@@ -64,6 +64,26 @@
           "path": "Sync folder inside repository: LeetCode/1248-count-number-of-nice-subarrays/1248-count-number-of-nice-subarrays.java",
           "sha": "03c8691a5c6ff877e59c8aadda547bc08427ebbb",
           "lastSyncedAt": "2026-09-01T08:42:07.122Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1310",
+      "title": "XOR Queries of a Subarray",
+      "slug": "xor-queries-of-a-subarray",
+      "problemName": "1310-xor-queries-of-a-subarray",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/xor-queries-of-a-subarray/",
+      "folderPath": "Sync folder inside repository: LeetCode/1310-xor-queries-of-a-subarray/",
+      "readmePath": "Sync folder inside repository: LeetCode/1310-xor-queries-of-a-subarray/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1310-xor-queries-of-a-subarray.java",
+          "path": "Sync folder inside repository: LeetCode/1310-xor-queries-of-a-subarray/1310-xor-queries-of-a-subarray.java",
+          "sha": "99a310c49d06867420b8935766036734095e7eae",
+          "lastSyncedAt": "2026-12-28T03:09:37.872Z"
         }
       ]
     },
