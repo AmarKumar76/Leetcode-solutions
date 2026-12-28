@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-26T19:42:10.361Z",
+  "updatedAt": "2026-12-28T02:49:13.914Z",
   "problems": [
     {
       "frontendId": "67",
@@ -64,6 +64,26 @@
           "path": "Sync folder inside repository: LeetCode/1441-build-an-array-with-stack-operations/1441-build-an-array-with-stack-operations.java",
           "sha": "9a8b9ec624ec6ba5133a9b38d2f75a5489763d9d",
           "lastSyncedAt": "2026-11-06T14:29:32.745Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1680",
+      "title": "Concatenation of Consecutive Binary Numbers",
+      "slug": "concatenation-of-consecutive-binary-numbers",
+      "problemName": "1680-concatenation-of-consecutive-binary-numbers",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/concatenation-of-consecutive-binary-numbers/",
+      "folderPath": "Sync folder inside repository: LeetCode/1680-concatenation-of-consecutive-binary-numbers/",
+      "readmePath": "Sync folder inside repository: LeetCode/1680-concatenation-of-consecutive-binary-numbers/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1680-concatenation-of-consecutive-binary-numbers.java",
+          "path": "Sync folder inside repository: LeetCode/1680-concatenation-of-consecutive-binary-numbers/1680-concatenation-of-consecutive-binary-numbers.java",
+          "sha": "414d9506fb49cd79d5568056b184a8ca0358fce4",
+          "lastSyncedAt": "2026-12-28T02:49:13.914Z"
         }
       ]
     },
