@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 134 | 67 | 63 | 4 |
+| 135 | 67 | 64 | 4 |
 
 ## Activity
 
@@ -28,20 +28,20 @@ Contains topicwise list of solved problems.
 | 2026-12-24 | 5 |
 | 2026-12-25 | 1 |
 | 2026-12-27 | 1 |
-| 2026-12-28 | 3 |
+| 2026-12-28 | 4 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 49 | 37% |
+| Array | 49 | 36% |
 | Depth-First Search | 38 | 28% |
 | Binary Tree | 31 | 23% |
 | Tree | 31 | 23% |
 | Breadth-First Search | 25 | 19% |
-| Bit Manipulation | 16 | 12% |
-| Hash Table | 16 | 12% |
-| String | 16 | 12% |
+| Bit Manipulation | 17 | 13% |
+| Hash Table | 17 | 13% |
+| String | 17 | 13% |
 | Database | 15 | 11% |
 | Sorting | 14 | 10% |
 
@@ -55,7 +55,7 @@ Contains topicwise list of solved problems.
 | [Binary Search](Topics/binary-search/) | 9 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 13 |
 | [Binary Tree](Topics/binary-tree/) | 31 |
-| [Bit Manipulation](Topics/bit-manipulation/) | 17 |
+| [Bit Manipulation](Topics/bit-manipulation/) | 18 |
 | [Boyer–Moore String-Search Algorithm](Topics/boyer-moore-string-search-algorithm/) | 1 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 1 |
 | [Breadth-First Search](Topics/breadth-first-search/) | 25 |
@@ -66,15 +66,15 @@ Contains topicwise list of solved problems.
 | [Depth-First Search](Topics/depth-first-search/) | 39 |
 | [Design](Topics/design/) | 1 |
 | [Dijkstra's Algorithm](Topics/dijkstra/) | 2 |
-| [Directed Acyclic Graph](Topics/directed-acyclic-graph/) | 1 |
+| [Directed Acyclic Graph](Topics/directed-acyclic-graph/) | 2 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 8 |
 | [DP on Trees](Topics/dp-on-trees/) | 2 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 6 |
 | [Enumeration](Topics/enumeration/) | 2 |
 | [Graph Theory](Topics/graph/) | 7 |
 | [Greedy](Topics/greedy/) | 4 |
-| [Hash Function](Topics/hash-function/) | 2 |
-| [Hash Table](Topics/hash-table/) | 17 |
+| [Hash Function](Topics/hash-function/) | 3 |
+| [Hash Table](Topics/hash-table/) | 18 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 7 |
 | [Interactive](Topics/interactive/) | 1 |
 | [Linked List](Topics/linked-list/) | 6 |
@@ -88,13 +88,13 @@ Contains topicwise list of solved problems.
 | [Quickselect](Topics/quickselect/) | 2 |
 | [Radix Sort](Topics/radix-sort/) | 1 |
 | [Recursion](Topics/recursion/) | 1 |
-| [Rolling Hash](Topics/rolling-hash/) | 1 |
+| [Rolling Hash](Topics/rolling-hash/) | 2 |
 | [Shortest Path](Topics/shortest-path/) | 2 |
 | [Simulation](Topics/simulation/) | 8 |
 | [Sliding Window](Topics/sliding-window/) | 4 |
 | [Sorting](Topics/sorting/) | 14 |
 | [Stack](Topics/stack/) | 7 |
-| [String](Topics/string/) | 17 |
+| [String](Topics/string/) | 18 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Ternary Search](Topics/ternary-search/) | 1 |
 | [Topological Sort](Topics/topological-sort/) | 2 |
