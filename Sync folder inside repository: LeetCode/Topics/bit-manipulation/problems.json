@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-28T02:49:13.914Z",
+  "updatedAt": "2026-12-28T03:09:37.872Z",
   "problems": [
     {
       "frontendId": "67",
@@ -224,6 +224,26 @@
           "path": "Sync folder inside repository: LeetCode/0476-number-complement/0476-number-complement.java",
           "sha": "22f7ce5c8511566386a79199ca68d4eba328d0f0",
           "lastSyncedAt": "2026-12-24T03:30:55.891Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1310",
+      "title": "XOR Queries of a Subarray",
+      "slug": "xor-queries-of-a-subarray",
+      "problemName": "1310-xor-queries-of-a-subarray",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/xor-queries-of-a-subarray/",
+      "folderPath": "Sync folder inside repository: LeetCode/1310-xor-queries-of-a-subarray/",
+      "readmePath": "Sync folder inside repository: LeetCode/1310-xor-queries-of-a-subarray/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1310-xor-queries-of-a-subarray.java",
+          "path": "Sync folder inside repository: LeetCode/1310-xor-queries-of-a-subarray/1310-xor-queries-of-a-subarray.java",
+          "sha": "99a310c49d06867420b8935766036734095e7eae",
+          "lastSyncedAt": "2026-12-28T03:09:37.872Z"
         }
       ]
     },
