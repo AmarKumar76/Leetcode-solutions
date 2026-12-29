@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "brainteaser",
+    "name": "Brainteaser",
+    "tagId": "32"
+  },
+  "updatedAt": "2026-12-29T04:01:47.981Z",
+  "problems": [
+    {
+      "frontendId": "2425",
+      "title": "Bitwise XOR of All Pairings",
+      "slug": "bitwise-xor-of-all-pairings",
+      "problemName": "2425-bitwise-xor-of-all-pairings",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/bitwise-xor-of-all-pairings/",
+      "folderPath": "Sync folder inside repository: LeetCode/2425-bitwise-xor-of-all-pairings/",
+      "readmePath": "Sync folder inside repository: LeetCode/2425-bitwise-xor-of-all-pairings/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2425-bitwise-xor-of-all-pairings.java",
+          "path": "Sync folder inside repository: LeetCode/2425-bitwise-xor-of-all-pairings/2425-bitwise-xor-of-all-pairings.java",
+          "sha": "ca74f215266d449c37f1c2ef3dd2d6ebc599b3ae",
+          "lastSyncedAt": "2026-12-29T04:01:47.981Z"
+        }
+      ]
+    }
+  ]
+}
