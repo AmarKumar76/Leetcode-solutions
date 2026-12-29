@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-28T03:46:57.019Z",
+  "updatedAt": "2026-12-29T02:44:45.233Z",
   "problems": [
     {
       "frontendId": "73",
@@ -184,6 +184,26 @@
           "path": "Sync folder inside repository: LeetCode/1248-count-number-of-nice-subarrays/1248-count-number-of-nice-subarrays.java",
           "sha": "03c8691a5c6ff877e59c8aadda547bc08427ebbb",
           "lastSyncedAt": "2026-09-01T08:42:07.122Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1442",
+      "title": "Count Triplets That Can Form Two Arrays of Equal XOR",
+      "slug": "count-triplets-that-can-form-two-arrays-of-equal-xor",
+      "problemName": "1442-count-triplets-that-can-form-two-arrays-of-equal-xor",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/count-triplets-that-can-form-two-arrays-of-equal-xor/",
+      "folderPath": "Sync folder inside repository: LeetCode/1442-count-triplets-that-can-form-two-arrays-of-equal-xor/",
+      "readmePath": "Sync folder inside repository: LeetCode/1442-count-triplets-that-can-form-two-arrays-of-equal-xor/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1442-count-triplets-that-can-form-two-arrays-of-equal-xor.java",
+          "path": "Sync folder inside repository: LeetCode/1442-count-triplets-that-can-form-two-arrays-of-equal-xor/1442-count-triplets-that-can-form-two-arrays-of-equal-xor.java",
+          "sha": "887ac6a8142378f13d01f15f23efe592951555c3",
+          "lastSyncedAt": "2026-12-29T02:44:45.233Z"
         }
       ]
     },
