@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-29T02:44:45.233Z",
+  "updatedAt": "2026-12-29T03:24:09.077Z",
   "problems": [
     {
       "frontendId": "73",
@@ -244,6 +244,26 @@
           "path": "Sync folder inside repository: LeetCode/2068-check-whether-two-strings-are-almost-equivalent/2068-check-whether-two-strings-are-almost-equivalent.java",
           "sha": "ace06d8849c3a59f001416509d313021187ccb3e",
           "lastSyncedAt": "2026-09-12T19:20:37.953Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2275",
+      "title": "Largest Combination With Bitwise AND Greater Than Zero",
+      "slug": "largest-combination-with-bitwise-and-greater-than-zero",
+      "problemName": "2275-largest-combination-with-bitwise-and-greater-than-zero",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/largest-combination-with-bitwise-and-greater-than-zero/",
+      "folderPath": "Sync folder inside repository: LeetCode/2275-largest-combination-with-bitwise-and-greater-than-zero/",
+      "readmePath": "Sync folder inside repository: LeetCode/2275-largest-combination-with-bitwise-and-greater-than-zero/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2275-largest-combination-with-bitwise-and-greater-than-zero.java",
+          "path": "Sync folder inside repository: LeetCode/2275-largest-combination-with-bitwise-and-greater-than-zero/2275-largest-combination-with-bitwise-and-greater-than-zero.java",
+          "sha": "e73407ba5c5327f51a3ef821651af30c939dc519",
+          "lastSyncedAt": "2026-12-29T03:24:09.077Z"
         }
       ]
     },
