@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-29T03:24:09.077Z",
+  "updatedAt": "2026-12-29T04:01:47.981Z",
   "problems": [
     {
       "frontendId": "66",
@@ -784,6 +784,26 @@
           "path": "Sync folder inside repository: LeetCode/2295-replace-elements-in-an-array/2295-replace-elements-in-an-array.java",
           "sha": "1ea021477f9ef715fc2d6ca5cbaeb92f456f24e2",
           "lastSyncedAt": "2026-12-10T06:09:55.883Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2425",
+      "title": "Bitwise XOR of All Pairings",
+      "slug": "bitwise-xor-of-all-pairings",
+      "problemName": "2425-bitwise-xor-of-all-pairings",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/bitwise-xor-of-all-pairings/",
+      "folderPath": "Sync folder inside repository: LeetCode/2425-bitwise-xor-of-all-pairings/",
+      "readmePath": "Sync folder inside repository: LeetCode/2425-bitwise-xor-of-all-pairings/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2425-bitwise-xor-of-all-pairings.java",
+          "path": "Sync folder inside repository: LeetCode/2425-bitwise-xor-of-all-pairings/2425-bitwise-xor-of-all-pairings.java",
+          "sha": "ca74f215266d449c37f1c2ef3dd2d6ebc599b3ae",
+          "lastSyncedAt": "2026-12-29T04:01:47.981Z"
         }
       ]
     },
