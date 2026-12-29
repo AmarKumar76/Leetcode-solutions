@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 136 | 67 | 65 | 4 |
+| 137 | 67 | 66 | 4 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 2 days | 8 days | 74 |
+| 3 days | 8 days | 75 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-07 | 1 |
 | 2026-12-09 | 1 |
 | 2026-12-10 | 1 |
 | 2026-12-12 | 1 |
@@ -29,33 +28,34 @@ Contains topicwise list of solved problems.
 | 2026-12-25 | 1 |
 | 2026-12-27 | 1 |
 | 2026-12-28 | 5 |
+| 2026-12-29 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 50 | 37% |
+| Array | 51 | 37% |
 | Depth-First Search | 38 | 28% |
 | Binary Tree | 31 | 23% |
 | Tree | 31 | 23% |
 | Breadth-First Search | 25 | 18% |
-| Bit Manipulation | 18 | 13% |
-| Hash Table | 17 | 13% |
-| String | 17 | 13% |
+| Bit Manipulation | 19 | 14% |
+| Hash Table | 18 | 13% |
+| String | 17 | 12% |
 | Database | 15 | 11% |
-| Sorting | 14 | 10% |
+| Math | 14 | 10% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 55 |
+| [Array](Topics/array/) | 56 |
 | [Backtracking](Topics/backtracking/) | 3 |
 | [Binary Lifting](Topics/binary-lifting/) | 2 |
 | [Binary Search](Topics/binary-search/) | 9 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 13 |
 | [Binary Tree](Topics/binary-tree/) | 31 |
-| [Bit Manipulation](Topics/bit-manipulation/) | 19 |
+| [Bit Manipulation](Topics/bit-manipulation/) | 20 |
 | [Boyer–Moore String-Search Algorithm](Topics/boyer-moore-string-search-algorithm/) | 1 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 1 |
 | [Breadth-First Search](Topics/breadth-first-search/) | 25 |
@@ -74,16 +74,16 @@ Contains topicwise list of solved problems.
 | [Graph Theory](Topics/graph/) | 7 |
 | [Greedy](Topics/greedy/) | 4 |
 | [Hash Function](Topics/hash-function/) | 3 |
-| [Hash Table](Topics/hash-table/) | 18 |
+| [Hash Table](Topics/hash-table/) | 19 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 7 |
 | [Interactive](Topics/interactive/) | 1 |
 | [Linked List](Topics/linked-list/) | 6 |
 | [Lowest Common Ancestor](Topics/lowest-common-ancestor/) | 2 |
-| [Math](Topics/math/) | 13 |
+| [Math](Topics/math/) | 14 |
 | [Matrix](Topics/matrix/) | 10 |
 | [Memoization](Topics/memoization/) | 1 |
 | [Merge Sort](Topics/merge-sort/) | 2 |
-| [Prefix Sum](Topics/prefix-sum/) | 7 |
+| [Prefix Sum](Topics/prefix-sum/) | 8 |
 | [Queue](Topics/queue/) | 1 |
 | [Quickselect](Topics/quickselect/) | 2 |
 | [Radix Sort](Topics/radix-sort/) | 1 |
