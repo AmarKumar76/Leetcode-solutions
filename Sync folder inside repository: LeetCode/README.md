@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 137 | 67 | 66 | 4 |
+| 138 | 67 | 67 | 4 |
 
 ## Activity
 
@@ -28,19 +28,19 @@ Contains topicwise list of solved problems.
 | 2026-12-25 | 1 |
 | 2026-12-27 | 1 |
 | 2026-12-28 | 5 |
-| 2026-12-29 | 1 |
+| 2026-12-29 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 51 | 37% |
+| Array | 52 | 38% |
 | Depth-First Search | 38 | 28% |
-| Binary Tree | 31 | 23% |
-| Tree | 31 | 23% |
+| Binary Tree | 31 | 22% |
+| Tree | 31 | 22% |
 | Breadth-First Search | 25 | 18% |
-| Bit Manipulation | 19 | 14% |
-| Hash Table | 18 | 13% |
+| Bit Manipulation | 20 | 14% |
+| Hash Table | 19 | 14% |
 | String | 17 | 12% |
 | Database | 15 | 11% |
 | Math | 14 | 10% |
@@ -49,18 +49,18 @@ Contains topicwise list of solved problems.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 56 |
+| [Array](Topics/array/) | 57 |
 | [Backtracking](Topics/backtracking/) | 3 |
 | [Binary Lifting](Topics/binary-lifting/) | 2 |
 | [Binary Search](Topics/binary-search/) | 9 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 13 |
 | [Binary Tree](Topics/binary-tree/) | 31 |
-| [Bit Manipulation](Topics/bit-manipulation/) | 20 |
+| [Bit Manipulation](Topics/bit-manipulation/) | 21 |
 | [Boyer–Moore String-Search Algorithm](Topics/boyer-moore-string-search-algorithm/) | 1 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 1 |
 | [Breadth-First Search](Topics/breadth-first-search/) | 25 |
 | [Bucket Sort](Topics/bucket-sort/) | 2 |
-| [Counting](Topics/counting/) | 2 |
+| [Counting](Topics/counting/) | 3 |
 | [Counting Sort](Topics/counting-sort/) | 1 |
 | [Database](Topics/database/) | 15 |
 | [Depth-First Search](Topics/depth-first-search/) | 39 |
@@ -74,7 +74,7 @@ Contains topicwise list of solved problems.
 | [Graph Theory](Topics/graph/) | 7 |
 | [Greedy](Topics/greedy/) | 4 |
 | [Hash Function](Topics/hash-function/) | 3 |
-| [Hash Table](Topics/hash-table/) | 19 |
+| [Hash Table](Topics/hash-table/) | 20 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 7 |
 | [Interactive](Topics/interactive/) | 1 |
 | [Linked List](Topics/linked-list/) | 6 |
